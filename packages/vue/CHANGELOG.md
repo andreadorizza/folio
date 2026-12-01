@@ -1,5 +1,13 @@
 # @stll/folio-vue
 
+## 0.38.6
+
+### Patch Changes
+
+- [#4025](https://github.com/stella/folio/pull/4025) [`7e61cdd`](https://github.com/stella/folio/commit/7e61cdde057aa8f077908fec9b91429e3203dd42) Thanks [@jan-kubica](https://github.com/jan-kubica)! - Defer the Vue formatting toolbar, table toolbar, document outline, dialogs, sidebar, and content-control widgets overlay out of the eager startup bundle.
+- Updated dependencies [[`68cb150`](https://github.com/stella/folio/commit/68cb15043d8694d6afc2c66993c7a024d3e9e39a), [`5df3fd5`](https://github.com/stella/folio/commit/5df3fd59f8d4eeb4c76afe932b0ea04b6f6cf5d0), [`fd26157`](https://github.com/stella/folio/commit/fd26157c47b68ace68e2e0ab6f752413ae40a4eb), [`2b56c6a`](https://github.com/stella/folio/commit/2b56c6aa35eadda331328fd64a1617e210966609), [`eb3bd23`](https://github.com/stella/folio/commit/eb3bd23e89102a7ff2744cce687e417352e00811), [`b82a973`](https://github.com/stella/folio/commit/b82a973b3c5729120ee9bbdeb12acda8587e2493), [`c41dd6b`](https://github.com/stella/folio/commit/c41dd6b45149a42ffb52c9f126de019e01353f5b), [`3d7e966`](https://github.com/stella/folio/commit/3d7e96627e4769ed92ec33026191480abba54a19), [`b2f645b`](https://github.com/stella/folio/commit/b2f645b8ba5bfd782a6458fc5651cc3638765fec), [`c209767`](https://github.com/stella/folio/commit/c209767457ae402691c78b83e467e952eded9ef1), [`a7fadc6`](https://github.com/stella/folio/commit/a7fadc6f4b218fbffbe0179432ab3a471906f20c), [`7cf7c4f`](https://github.com/stella/folio/commit/7cf7c4fca81845b9bdb6b23747c4adb676a085ac), [`a5b92f9`](https://github.com/stella/folio/commit/a5b92f998ab339234984b30f104c22ee68bdd9b2), [`dd6d4e6`](https://github.com/stella/folio/commit/dd6d4e6a454e90689b8c776c5ea0f5b8704fade4), [`22616db`](https://github.com/stella/folio/commit/22616db4a4016b3cac70a8b9bf0457a720c555ea), [`1c6f81e`](https://github.com/stella/folio/commit/1c6f81e300659a769f9463c5e256832f1a6ea397)]:
+  - @stll/folio-core@0.89.1
+
 ## 0.38.5
 
 ### Patch Changes

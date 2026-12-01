@@ -1,5 +1,33 @@
 # @stll/docx-core
 
+## 0.52.1
+
+### Patch Changes
+
+- [#4030](https://github.com/stella/folio/pull/4030) [`536022b`](https://github.com/stella/folio/commit/536022b20186e691ec631a41639cfe7ef89c32cc) Thanks [@jan-kubica](https://github.com/jan-kubica)! - Do not treat a deferred-only removal seam at a paragraph edge as a cut piece of an adjacent inline wrapper when folding kept boundaries during revision resolution.
+
+- [#3979](https://github.com/stella/folio/pull/3979) [`a662ee8`](https://github.com/stella/folio/commit/a662ee8dd2b9fb63c3c8fea11219deddd2d991e0) Thanks [@jan-kubica](https://github.com/jan-kubica)! - Keep a pending paragraph property change consistent with the joined paragraph after a direct join.
+
+- [#3946](https://github.com/stella/folio/pull/3946) [`36b156e`](https://github.com/stella/folio/commit/36b156ea5efc2dd38fab562435f8083f307ae281) Thanks [@jan-kubica](https://github.com/jan-kubica)! - Preserve automatic note marks when edits remove surrounding text across comment boundaries.
+
+- [#4031](https://github.com/stella/folio/pull/4031) [`d3bf77e`](https://github.com/stella/folio/commit/d3bf77e0f520a1a7a56d481a4eb1ae007d78ec25) Thanks [@jan-kubica](https://github.com/jan-kubica)! - Cap an accepted insertion's join depth across contiguous removed tracked wrappers so it does not merge unrelated adjacent containers.
+
+- [#4029](https://github.com/stella/folio/pull/4029) [`6c492a3`](https://github.com/stella/folio/commit/6c492a3ff4284111bed1d7ff371ddd19cb431819) Thanks [@jan-kubica](https://github.com/jan-kubica)! - Keep section-ending paragraphs visible when checking whether a following inserted paragraph opens a section during batch rejection.
+
+- [#4015](https://github.com/stella/folio/pull/4015) [`6a0f306`](https://github.com/stella/folio/commit/6a0f30666dca0f9021d3ea112b58b3046c029b73) Thanks [@jan-kubica](https://github.com/jan-kubica)! - Fall back to a full census in package key indexes when a derived count would go negative.
+
+- [#4022](https://github.com/stella/folio/pull/4022) [`6b59dc2`](https://github.com/stella/folio/commit/6b59dc2b9139aa653263325a2c61728fa66a500c) Thanks [@jan-kubica](https://github.com/jan-kubica)! - Keep range boundaries retained from a deleted table in the table gap when moving them to a surviving paragraph would cross an intervening block, range boundary, or section break.
+
+- [#3939](https://github.com/stella/folio/pull/3939) [`0506a88`](https://github.com/stella/folio/commit/0506a88b1619507063c5b3aa2635d7383716c722) Thanks [@jan-kubica](https://github.com/jan-kubica)! - Keep review range boundaries in their original gap across surviving blocks and section breaks.
+
+- [#3951](https://github.com/stella/folio/pull/3951) [`7cf7c4f`](https://github.com/stella/folio/commit/7cf7c4fca81845b9bdb6b23747c4adb676a085ac) Thanks [@jan-kubica](https://github.com/jan-kubica)! - Reserve physical revision identities when leasing and applying collaborative edits.
+
+- [#4010](https://github.com/stella/folio/pull/4010) [`a32b591`](https://github.com/stella/folio/commit/a32b591dffb05c2e56f4e9173ff3ab68eed2aa1c) Thanks [@jan-kubica](https://github.com/jan-kubica)! - Report `INVALID_OPERATION` when rebasing a paragraph restoration over a concurrent edit that needs new ids to cut an identified record.
+
+- [#3986](https://github.com/stella/folio/pull/3986) [`a5b92f9`](https://github.com/stella/folio/commit/a5b92f998ab339234984b30f104c22ee68bdd9b2) Thanks [@jan-kubica](https://github.com/jan-kubica)! - Treat a comment suggested in a footnote or endnote as a pending suggestion of that story, so it can be exported, accepted and saved.
+
+- [#4009](https://github.com/stella/folio/pull/4009) [`22616db`](https://github.com/stella/folio/commit/22616db4a4016b3cac70a8b9bf0457a720c555ea) Thanks [@jan-kubica](https://github.com/jan-kubica)! - Skip block-level range boundaries and deleted added paragraph marks when resolving a container-final paragraph deletion.
+
 ## 0.52.0
 
 ### Minor Changes
